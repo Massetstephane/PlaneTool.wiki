@@ -1,10 +1,10 @@
 #  _Welcome to the_ **PlaneTool** _wiki!_
 
 `Using only Blender (3.0.1 now) everything i need is in Blender, baking Texture technique to make UV paint layout and
-Texture Paint tool in blender and base texture made in blender using tool for that. I use Photoshop (license) to finalize
-template and you don't need more.`
+Texture Paint tool in blender and base texture made in blender using tool for that. using Photoshop2022 (license) to finalize
+template and you don't need more. `
 
-Next Part Giro Light (Total less than 2800 faces) miror turn around light
+Next Part : ***Giro Light*** (Total less than 2800 faces) miror turn around light
 * Blender
 
 ![](https://github.com/Massetstephane/PlaneTool/blob/56b3e7a7d5b11b2dc7d42f594d7c7f422e4fb962/DATA&PICTURE/Giro.jpg)
